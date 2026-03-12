@@ -17,7 +17,7 @@ Here are the books I am currently studying, tracked in order:
 **2. [Grokking Deep Learning](https://www.manning.com/books/grokking-deep-learning)** by Andrew Trask  
 **3. [Deep Learning with Python (3rd Ed)](https://www.manning.com/books/deep-learning-with-python-third-edition)** by François Chollet  
 **4. [Fluent Python (2nd Ed)](https://www.oreilly.com/library/view/fluent-python-2nd/9781492056348/)** by Luciano Ramalho  
-**5. [Hands-On Machine Learning](https://www.oreilly.com/library/view/hands-on-machine-learning/9781098125967/)** by Aurélien Géron  
+**5. [Hands-On Machine Learning with Scikit-Learn and PyTorch](https://www.oreilly.com/library/view/hands-on-machine-learning/9798341607972/)** by Aurélien Géron  
 **6. [Build a Large Language Model (From Scratch)](https://www.manning.com/books/build-a-large-language-model-from-scratch)** by Sebastian Raschka  
 **7. [Designing Data-Intensive Applications](https://dataintensive.net/)** by Martin Kleppmann  
 
